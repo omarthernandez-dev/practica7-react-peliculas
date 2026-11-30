@@ -11,10 +11,11 @@ export function Footer() {
           }}
         />
         <div className="footer-info">
-          <p><strong>Universidad de Guadalajara</strong> — Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI)</p>
-          <p><strong>Carrera:</strong> Ingeniería Informática | <strong>Ciclo:</strong> 2026-B</p>
-          <p><strong>Alumno:</strong> Omar Torres Hernández | <strong>Código:</strong> 218767619</p>
+          <p><strong>Institución:</strong> CUCEI - Universidad de Guadalajara</p>
+          <p><strong>Carrera:</strong> Ingeniería Informática | <strong>Materia:</strong> Desarrollo de aplicaciones Web en la nube y moviles</p>
+          <p><strong>Alumno:</strong> Omar Torres Hernández (Código: 218767619)</p>
           <p><strong>Profesor:</strong> Mtro. Zeus Cobián</p>
+          <p><strong>Calendario escolar:</strong> 2026-B | <strong>Mes y año:</strong> Noviembre 2026</p>
         </div>
       </div>
     </footer>

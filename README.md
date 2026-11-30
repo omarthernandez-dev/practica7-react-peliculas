@@ -1,16 +1,47 @@
-# React + Vite
+# Práctica 7: Aplicación Web de Películas con React, Vite, React Router, GitHub y Netlify
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Integrantes
+* **Alumno:** Omar Torres Hernández (Código: 218767619) — *Modalidad Individual*
+* **Profesor:** Mtro. Zeus Cobián
+* **Institución:** Universidad de Guadalajara — Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI)
+* **Carrera:** Ingeniería Informática | **Calendario:** 2026-B
 
-Currently, two official plugins are available:
+## Objetivo
+Desarrollar una aplicación web SPA en React utilizando Vite como entorno de desarrollo, que consuma información de una API externa de películas (TMDB), muestre un listado y el detalle de cada película mediante enrutamiento dinámico, y sea versionada en GitHub y publicada en Netlify.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
+* **React 19**
+* **Vite**
+* **React Router DOM**
+* **CSS3** (CSS Grid y Flexbox)
+* **API de TMDB (The Movie Database)**
+* **Git & GitHub**
+* **Netlify**
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Estructura general del proyecto
+```text
+practica7-react-peliculas/
+├── public/
+│   ├── _redirects
+│   └── logo-cucei.png
+├── src/
+│   ├── components/
+│   │   ├── Footer.jsx
+│   │   ├── MovieCard.jsx
+│   │   └── MovieGrid.jsx
+│   ├── pages/
+│   │   ├── LandingPage.jsx
+│   │   └── MovieDetails.jsx
+│   ├── routers/
+│   │   └── AppRouter.jsx
+│   ├── services/
+│   │   └── httpClient.js
+│   ├── utils/
+│   │   └── getMovieImg.js
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .env
+├── .gitignore
+├── index.html
+└── package.json
